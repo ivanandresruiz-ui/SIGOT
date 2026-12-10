@@ -22,8 +22,8 @@ Desarrollar una plataforma web segura, adaptable a móviles y administrable que 
 | Actor | Capacidades principales |
 |---|---|
 | Visitante no registrado | Consultar inicio, recorridos, destinos, prestadores, ofertas, calendario y chatbot; contactar al PST. |
-| Turista registrado | Funciones públicas, además de solicitar cotizaciones o reservas, consultar historial y administrar su perfil. |
-| Operador / PST | Administrar perfil y oferta propia; diligenciar ficha técnica y portafolio; gestionar recorridos, paquetes, itinerarios, actividades y cotizaciones. |
+| Turista registrado | Puede crear su propia cuenta mediante registro público; además de las funciones públicas, puede solicitar cotizaciones o reservas, consultar historial y administrar su perfil. |
+| Operador / PST | Cuenta creada exclusivamente por un administrador. Puede administrar perfil y oferta propia; diligenciar ficha técnica y portafolio; gestionar recorridos, paquetes, itinerarios, actividades y cotizaciones. |
 | Administrador / OGD / facilitador | Administrar usuarios y roles, validar PST y documentos, aprobar fichas y portafolios, gestionar contenidos, publicidad, reportes y parámetros generales. |
 
 Los permisos definitivos deberán aplicarse en el backend, no solamente ocultando opciones en la interfaz. Un operador solo podrá modificar los recursos que tenga autorizados.
@@ -91,7 +91,11 @@ Los permisos definitivos deberán aplicarse en el backend, no solamente ocultand
 ## 7. Reglas de negocio iniciales
 
 1. Un visitante puede explorar el portal sin registrarse.
-2. Para cotizar o solicitar una reserva se exigirá autenticación, según el flujo final aprobado.
+2. Cualquier persona puede registrarse públicamente como turista.
+3. El registro público nunca permitirá asignarse el rol de operador/PST ni el de administrador.
+4. Las cuentas de operador/PST serán creadas exclusivamente por un administrador autorizado.
+5. La creación de cuentas de administrador también estará restringida a un procedimiento administrativo autorizado; no habrá auto-registro de administradores.
+6. Para cotizar o solicitar una reserva se exigirá autenticación, según el flujo final aprobado.
 3. Un PST administra su perfil y los recursos que le pertenecen; el administrador valida y publica.
 4. Una ficha o portafolio enviado no se publica automáticamente: requiere revisión administrativa.
 5. El precio final debe detallar precio base, cantidad de personas, seguro, descuento, moneda y total.
@@ -113,6 +117,9 @@ Los permisos definitivos deberán aplicarse en el backend, no solamente ocultand
 ## 9. Decisiones acordadas y pendientes de validación
 
 ### Acordado para la primera versión
+- Registro público habilitado para cualquier persona únicamente con el rol de turista.
+- Las cuentas de operadores/PST serán creadas exclusivamente por administradores; no existirá auto-registro ni autoasignación de ese rol.
+- La asignación del rol de administrador no estará disponible desde el registro público.
 - No se desarrollarán pagos en línea, pasarela de pagos ni procesamiento de tarjetas.
 - Sí se desarrollarán solicitudes de reserva y cotizaciones sin cobro dentro de SIGOT, con estados, historial y contacto con el PST por WhatsApp cuando corresponda.
 - El chatbot forma parte del alcance funcional; su modalidad técnica (FAQ administrada, IA o enfoque híbrido) se definirá en el diseño.
