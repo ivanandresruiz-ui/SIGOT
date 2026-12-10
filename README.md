@@ -3,6 +3,11 @@
 
 SIGOT es una plataforma web para organizar la oferta, operación y promoción de servicios turísticos. El proyecto contempla un portal público, herramientas de gestión para operadores/prestadores turísticos y administración central.
 
+### Alcance de la primera versión
+- No se implementarán pagos en línea ni pasarela de pagos en esta etapa.
+- Sí se contemplan solicitudes de reserva y cotizaciones sin cobro dentro de la plataforma, con seguimiento y contacto con el operador.
+- Se incluirá un chatbot funcional de atención turística; el tipo de integración/IA se definirá durante el diseño.
+
 ### Alcance inicial
 - Portal turístico: recorridos, destinos, prestadores, ofertas, calendario y contacto.
 - Gestión de paquetes y cotizaciones: itinerarios, alojamientos, actividades, seguros, descuentos, moneda y reportes.
