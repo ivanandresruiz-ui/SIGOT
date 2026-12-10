@@ -52,7 +52,7 @@ Servicios complementarios:
 - generación de PDF / Excel
 - conversión de moneda
 - enlace de contacto WhatsApp
-- chatbot (alcance por definir)
+- chatbot de atención turística (modalidad técnica por definir)
 ```
 
 ## 4. Organización propuesta del repositorio
@@ -120,7 +120,7 @@ No se expondrán directamente las entidades de base de datos en las respuestas p
 - **PDF/Excel:** generación desde backend para cotizaciones y reportes.
 - **COP/USD:** guardar tasa aplicada, fecha y moneda base en cada cotización.
 - **Archivos:** guardar metadatos en la base de datos y los binarios en almacenamiento adecuado; evitar almacenar imágenes grandes como texto en tablas.
-- **Chatbot:** comenzar con preguntas frecuentes verificadas y derivación humana; evaluar IA después de definir presupuesto, privacidad y fuentes autorizadas.
+- **Chatbot:** el componente es parte del alcance de la primera versión. Se definirá si inicia con preguntas frecuentes verificadas, IA o un enfoque híbrido, con derivación humana y fuentes de información controladas.
 
 ## 8. Secuencia de construcción
 
@@ -142,4 +142,4 @@ No se expondrán directamente las entidades de base de datos en las respuestas p
 - Hosting y almacenamiento de archivos.
 - Estrategia de autenticación (sesión o token) según despliegue.
 - Proveedor/fuente de tasa de cambio.
-- Alcance técnico del chatbot y pagos, si se aprueban.
+- Modalidad técnica del chatbot (FAQ, IA o híbrido), fuentes autorizadas y reglas de privacidad.
