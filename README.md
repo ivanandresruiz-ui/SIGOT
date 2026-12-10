@@ -25,6 +25,11 @@ Madrevieja Videles se toma como contexto territorial inicial para concretar requ
 - [Análisis de requerimientos](docs/analisis-requerimientos.md)
 - [Arquitectura propuesta](docs/arquitectura-propuesta.md)
 - [Modelo de datos inicial](docs/modelo-datos-inicial.md)
+- [Estructura del repositorio](docs/estructura-repositorio.md)
+- [Guía de colaboración](CONTRIBUTING.md)
+
+### Colaboración
+Las tareas se registrarán mediante GitHub Issues y el tablero del proyecto. Los cambios se desarrollarán en ramas independientes y se integrarán a `main` mediante Pull Requests revisados. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para seguir el flujo de trabajo. Hay plantillas disponibles para nuevas funcionalidades, errores y Pull Requests.
 
 ### Estado del proyecto
 Primera etapa: análisis y documentación. No se deben implementar decisiones marcadas como pendientes hasta validarlas con el equipo.
