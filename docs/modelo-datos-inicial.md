@@ -10,6 +10,12 @@ El modelo combina las entidades generales de SIGOT con las necesidades operativa
 - **Rol:** nombre y descripción.
 - **Permiso:** código y descripción de una capacidad.
 - **UsuarioRol:** relación entre usuarios y roles, si se requiere más de un rol por usuario.
+
+### Política de creación de cuentas acordada
+- El formulario público de registro crea únicamente cuentas con rol **Turista**.
+- Las cuentas con rol **Operador/PST** son creadas desde el panel administrativo por un administrador autorizado.
+- El rol **Administrador** no puede obtenerse mediante registro público ni autoasignación; su alta debe realizarse mediante un procedimiento administrativo controlado.
+- El backend debe validar estas reglas en cada operación de creación y asignación de roles; no basta con ocultar opciones en el frontend.
 - **RolPermiso:** permisos asociados a cada rol.
 - **Prestador (PST):** usuario o cuenta responsable, razón social/nombre, RNT, contacto, historia, sello diferencial, estado de validación y datos institucionales.
 - **DocumentoPrestador:** tipo, número/referencia, archivo, fecha de vencimiento y estado de revisión.
