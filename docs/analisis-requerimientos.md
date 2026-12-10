@@ -110,13 +110,19 @@ Los permisos definitivos deberán aplicarse en el backend, no solamente ocultand
 7. Probar cálculos, permisos, formularios, dispositivos móviles y seguridad.
 8. Capacitar, publicar y dar seguimiento.
 
-## 9. Decisiones pendientes de validación
+## 9. Decisiones acordadas y pendientes de validación
 
-- ¿La reserva será una solicitud/cotización con contacto por WhatsApp, tendrá pago en línea o soportará ambos flujos?
+### Acordado para la primera versión
+- No se desarrollarán pagos en línea, pasarela de pagos ni procesamiento de tarjetas.
+- Sí se desarrollarán solicitudes de reserva y cotizaciones sin cobro dentro de SIGOT, con estados, historial y contacto con el PST por WhatsApp cuando corresponda.
+- El chatbot forma parte del alcance funcional; su modalidad técnica (FAQ administrada, IA o enfoque híbrido) se definirá en el diseño.
+- La prioridad de ingeniería será construir un backend seguro y mantenible y un frontend profesional, responsive y conectado a funcionalidades reales.
+
+### Pendiente de validación
 - ¿El seguro se cobra por persona o como valor fijo por paquete? ¿Se permitirán ambas modalidades?
 - ¿El módulo de paquetes lo usarán únicamente operadores/PST o también el turista?
 - ¿La conversión COP/USD usará una tasa manual administrada o una fuente externa? ¿Qué tasa y fecha se mostrarán?
-- ¿El chatbot será inicialmente de preguntas frecuentes con respuestas administradas o tendrá IA generativa?
+- ¿El chatbot comenzará con preguntas frecuentes administradas, IA generativa o un enfoque híbrido?
 - ¿La publicidad será de banners/patrocinadores, promoción de PST o ambas?
 - ¿Qué campos, validaciones y plantillas exactas de FT-TN-MV-01 y FRM-POR-MV-02 deben respetarse?
 - ¿Qué motor de base de datos, hosting, presupuesto y plazo aprueba el equipo?
