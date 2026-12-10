@@ -1,2 +1,2 @@
 # SIGOT
-Sistema Integral de Gestión para Operadores Turísticos.  Copiar descripción
+Sistema Integral de Gestión para Operadores Turísticos.  
