@@ -375,3 +375,9 @@ Los documentos contienen propuestas y decisiones pendientes identificadas. Antes
 ---
 
 **SIGOT — Tecnología para organizar, fortalecer y promover la gestión turística.**
+
+## Gestión del proyecto y evaluación DevOps
+
+La planificación Scrum, las evidencias de cada sprint y la ruta para cumplir los criterios de Desarrollo de Software II se documentan en [docs/evaluacion-gustavo.md](docs/evaluacion-gustavo.md). Las plantillas de Sprint Planning, Daily, Review y Retrospectiva están en [docs/sprints/plantillas/](docs/sprints/plantillas/).
+
+**Importante:** las plantillas no sustituyen actas reales. Las actas se completan con los asistentes, acuerdos y resultados que efectivamente ocurran. El tablero GitHub Projects, los milestones y las reglas de protección de main deben configurarse y verificarse en GitHub antes de declararlos habilitados.
